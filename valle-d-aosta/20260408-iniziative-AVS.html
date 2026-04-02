@@ -3,87 +3,131 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Iniziative Consiliari - Download Testi Aula</title>
+    <title>Iniziative Consiliari AVS - Aprile 2026</title>
     <style>
         body {
-            font-family: 'Segoe UI', Helvetica, Arial, sans-serif;
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
             line-height: 1.5;
             color: #2d3748;
             max-width: 1000px;
             margin: 30px auto;
             padding: 0 20px;
-            background-color: #f8fafc;
+            background-color: #f0f4f8;
         }
         header {
-            background-color: #004481;
+            background-color: #004481; /* Blu istituzionale */
             color: white;
-            padding: 25px;
-            border-radius: 8px 8px 0 0;
-            text-align: center;
+            padding: 25px 35px;
+            border-radius: 12px 12px 0 0;
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
         }
-        header h1 { margin: 0; font-size: 1.6rem; }
-        header p { margin: 5px 0 0; opacity: 0.9; }
+        .logo-container {
+            flex-shrink: 0;
+            width: 90px;
+            height: 90px;
+            background: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            border: 2px solid rgba(255,255,255,0.3);
+        }
+        .logo-avs {
+            width: 100%;
+            height: 100%;
+            object-fit: contain; /* Assicura che il logo riempia bene il cerchio */
+        }
+        .header-text {
+            text-align: left;
+        }
+        header h1 { 
+            margin: 0; 
+            font-size: 1.8rem; 
+            font-weight: 700;
+        }
+        header p { 
+            margin: 5px 0 0; 
+            opacity: 0.9; 
+            font-size: 1.1rem;
+            font-weight: 400;
+        }
         .list-container {
             background: white;
             border: 1px solid #e2e8f0;
-            border-radius: 0 0 8px 8px;
+            border-radius: 0 0 12px 12px;
             overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
         }
         .item {
             display: grid;
             grid-template-columns: 60px 1fr 180px;
             align-items: center;
-            padding: 20px;
+            padding: 25px;
             border-bottom: 1px solid #edf2f7;
-            transition: background 0.2s;
+            transition: background 0.2s ease;
         }
         .item:last-child { border-bottom: none; }
-        .item:hover { background-color: #f1f5f9; }
+        .item:hover { background-color: #f8fafc; }
+        
         .odg-num {
-            font-size: 1.4rem;
+            font-size: 1.5rem;
             font-weight: 800;
             color: #004481;
             text-align: center;
         }
         .details h3 {
-            margin: 0 0 4px 0;
+            margin: 0 0 6px 0;
             font-size: 0.85rem;
             color: #718096;
             text-transform: uppercase;
+            letter-spacing: 1px;
         }
         .details .title {
             font-weight: 600;
-            font-size: 1.05rem;
+            font-size: 1.1rem;
             color: #1a202c;
             display: block;
-            margin-bottom: 5px;
+            margin-bottom: 8px;
+            line-height: 1.4;
         }
         .details .authors {
-            font-size: 0.85rem;
+            font-size: 0.9rem;
             color: #4a5568;
             font-style: italic;
         }
         .download-btn {
             display: inline-block;
-            background-color: #e53e3e;
+            background-color: #e53e3e; /* Rosso per richiamare il logo */
             color: white;
-            padding: 10px 15px;
-            border-radius: 5px;
+            padding: 12px 18px;
+            border-radius: 8px;
             text-decoration: none;
-            font-weight: bold;
-            font-size: 0.8rem;
+            font-weight: 700;
+            font-size: 0.85rem;
             text-align: center;
-            transition: background 0.2s;
+            transition: all 0.2s ease;
+            box-shadow: 0 2px 4px rgba(229, 62, 62, 0.2);
         }
-        .download-btn:hover { background-color: #c53030; }
+        .download-btn:hover { 
+            background-color: #c53030; 
+            transform: translateY(-1px);
+            box-shadow: 0 4px 8px rgba(229, 62, 62, 0.3);
+        }
         footer {
             text-align: center;
-            margin-top: 30px;
+            margin-top: 40px;
             font-size: 0.85rem;
-            color: #a0aec0;
+            color: #718096;
+            padding-bottom: 50px;
         }
         @media (max-width: 768px) {
-            .item { grid-template-columns: 1fr; gap: 15px; text-align: center; }
+            header { flex-direction: column; text-align: center; padding: 30px 20px; }
+            .header-text { text-align: center; }
+            .item { grid-template-columns: 1fr; gap: 20px; text-align: center; }
             .download-btn { width: 100%; }
         }
     </style>
@@ -91,8 +135,13 @@
 <body>
 
 <header>
-    <h1>Consiglio Regionale della Valle d'Aosta</h1>
-    <p>Adunanza 8-9 Aprile 2026 | Download Testi Iniziative</p>
+    <div class="logo-container">
+        <img src="AVS-Simbolo.png" alt="Logo AVS" class="logo-avs">
+    </div>
+    <div class="header-text">
+        <h1>Consiglio Regionale della Valle d'Aosta</h1>
+        <p>Iniziative Minelli - Campotaro - Torrione | Adunanza 8-9 Aprile 2026</p>
+    </div>
 </header>
 
 <div class="list-container">
@@ -220,7 +269,7 @@
 </div>
 
 <footer>
-    Link generati seguendo il protocollo di download diretto del Consiglio Regionale della Valle d'Aosta.
+    Documento con i testi ufficiali dell'aula - XVII Legislatura.
 </footer>
 
 </body>
