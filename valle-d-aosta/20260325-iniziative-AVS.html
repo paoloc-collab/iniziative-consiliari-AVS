@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniziative Consiliari AVS - Marzo 2026</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            line-height: 1.5;
+            color: #2d3748;
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 0 20px;
+            background-color: #f0f4f8;
+        }
+        header {
+            background-color: #004481;
+            color: white;
+            padding: 25px 35px;
+            border-radius: 12px 12px 0 0;
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        .logo-container {
+            flex-shrink: 0;
+            width: 90px;
+            height: 90px;
+            background: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            border: 2px solid rgba(255,255,255,0.3);
+        }
+        .logo-avs {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+        .header-text {
+            text-align: left;
+        }
+        header h1 { 
+            margin: 0; 
+            font-size: 1.8rem; 
+            font-weight: 700;
+        }
+        header p { 
+            margin: 5px 0 0; 
+            opacity: 0.9; 
+            font-size: 1.1rem;
+        }
+        .list-container {
+            background: white;
+            border: 1px solid #e2e8f0;
+            border-radius: 0 0 12px 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        .item {
+            display: grid;
+            grid-template-columns: 60px 1fr 180px;
+            align-items: center;
+            padding: 25px;
+            border-bottom: 1px solid #edf2f7;
+            transition: background 0.2s ease;
+        }
+        .item:last-child { border-bottom: none; }
+        .item:hover { background-color: #f8fafc; }
+        
+        .odg-num {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: #004481;
+            text-align: center;
+        }
+        .details h3 {
+            margin: 0 0 6px 0;
+            font-size: 0.85rem;
+            color: #718096;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .details .title {
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: #1a202c;
+            display: block;
+            margin-bottom: 8px;
+            line-height: 1.4;
+        }
+        .details .authors {
+            font-size: 0.9rem;
+            color: #4a5568;
+            font-style: italic;
+        }
+        .download-btn {
+            display: inline-block;
+            background-color: #e53e3e;
+            color: white;
+            padding: 12px 18px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.85rem;
+            text-align: center;
+            transition: all 0.2s ease;
+            box-shadow: 0 2px 4px rgba(229, 62, 62, 0.2);
+        }
+        .download-btn:hover { 
+            background-color: #c53030; 
+            transform: translateY(-1px);
+        }
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 0.85rem;
+            color: #718096;
+            padding-bottom: 50px;
+        }
+        @media (max-width: 768px) {
+            header { flex-direction: column; text-align: center; padding: 30px 20px; }
+            .header-text { text-align: center; }
+            .item { grid-template-columns: 1fr; gap: 20px; text-align: center; }
+            .download-btn { width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo-container">
+        <img src="AVS-Simbolo.png" alt="Logo AVS" class="logo-avs">
+    </div>
+    <div class="header-text">
+        <h1>Consiglio Regionale della Valle d'Aosta</h1>
+        <p>Iniziative Minelli - Campotaro - Torrione | Adunanza 25-26 Marzo 2026</p>
+    </div>
+</header>
+
+<div class="list-container">
+
+    <div class="item">
+        <div class="odg-num">5.01</div>
+        <div class="details">
+            <h3>Interrogazione n. 139/XVII</h3>
+            <span class="title">Ritardi nei lavori ferroviari Ivrea-Aosta: cosa sta succedendo?</span>
+            <span class="authors">Campotaro Andrea, Minelli Chiara</span>
+        </div>
+        <a href="https://wdd.consiglio.vda.it/consiglio/ilaweb20.nsf/TestoAllegatoDownload.xsp/pub/XVII/2026/20787?kt=2026%24LEGAT%2420787%24TESTO%242" class="download-btn" target="_blank">SCARICA TESTO (PDF)</a>
+    </div>
+
+    <div class="item">
+        <div class="odg-num">10</div>
+        <div class="details">
+            <h3>Interrogazione n. 131/XVII</h3>
+            <span class="title">Mancanza attivazione della frequenza in modalità sincrona presso l'Università della Valle d'Aosta per i percorsi abilitanti dei docenti per l'anno accademico in corso.</span>
+            <span class="authors">Campotaro Andrea, Minelli Chiara</span>
+        </div>
+        <a href="https://wdd.consiglio.vda.it/consiglio/ilaweb20.nsf/TestoAllegatoDownload.xsp/pub/XVII/2026/20766?kt=2026%24LEGAT%2420766%24TESTO%242" class="download-btn" target="_blank">SCARICA TESTO (PDF)</a>
+    </div>
+
+    <div class="item">
+        <div class="odg-num">12</div>
+        <div class="details">
+            <h3>Interrogazione n. 130/XVII</h3>
+            <span class="title">Rimborsi per mobilità degli studenti e delle studentesse fuori Valle.</span>
+            <span class="authors">Campotaro Andrea, Minelli Chiara</span>
+        </div>
+        <a href="https://wdd.consiglio.vda.it/consiglio/ilaweb20.nsf/TestoAllegatoDownload.xsp/pub/XVII/2026/20764?kt=2026%24LEGAT%2420764%24TESTO%242" class="download-btn" target="_blank">SCARICA TESTO (PDF)</a>
+    </div>
+
+    <div class="item">
+        <div class="odg-num">20</div>
+        <div class="details">
+            <h3>Interrogazione n. 129/XVII</h3>
+            <span class="title">Aggiornamento sui risultati del progetto "Lo sci per tutte le abilità".</span>
+            <span class="authors">Minelli Chiara, Campotaro Andrea</span>
+        </div>
+        <a href="https://wdd.consiglio.vda.it/consiglio/ilaweb20.nsf/TestoAllegatoDownload.xsp/pub/XVII/2026/20762?kt=2026%24LEGAT%2420762%24TESTO%242" class="download-btn" target="_blank">SCARICA TESTO (PDF)</a>
+    </div>
+
+    <div class="item">
+        <div class="odg-num">26</div>
+        <div class="details">
+            <h3>Interpellanza n. 137/XVII</h3>
+            <span class="title">Revisione delibera su smart working.</span>
+            <span class="authors">Minelli Chiara, Campotaro Andrea</span>
+        </div>
+        <a href="https://wdd.consiglio.vda.it/consiglio/ilaweb20.nsf/TestoAllegatoDownload.xsp/pub/XVII/2026/20726?kt=2026%24LEGAT%2420726%24TESTO%242" class="download-btn" target="_blank">SCARICA TESTO (PDF)</a>
+    </div>
+
+    <div class="item">
+        <div class="odg-num">37</div>
+        <div class="details">
+            <h3>Interpellanza n. 139/XVII</h3>
+            <span class="title">Misura strutturale di conciliazione vita e lavoro nel periodo estivo.</span>
+            <span class="authors">Torrione Eugenio</span>
+        </div>
+        <a href="https://wdd.consiglio.vda.it/consiglio/ilaweb20.nsf/TestoAllegatoDownload.xsp/pub/XVII/2026/20731?kt=2026%24LEGAT%2420731%24TESTO%242" class="download-btn" target="_blank">SCARICA TESTO (PDF)</a>
+    </div>
+
+    <div class="item">
+        <div class="odg-num">38</div>
+        <div class="details">
+            <h3>Interpellanza n. 144/XVII</h3>
+            <span class="title">Stato dell'autonomia energetica della Valle d'Aosta.</span>
+            <span class="authors">Minelli Chiara, Campotaro Andrea</span>
+        </div>
+        <a href="https://wdd.consiglio.vda.it/consiglio/ilaweb20.nsf/TestoAllegatoDownload.xsp/pub/XVII/2026/20765?kt=2026%24LEGAT%2420765%24TESTO%242" class="download-btn" target="_blank">SCARICA TESTO (PDF)</a>
+    </div>
+
+    <div class="item">
+        <div class="odg-num">39</div>
+        <div class="details">
+            <h3>Interpellanza n. 145/XVII</h3>
+            <span class="title">Stato dell'arte del Docfap per raddoppio binari della tratta ferroviaria Chivasso-Ivrea e raddoppi selettivi sulla Ivrea-Aosta.</span>
+            <span class="authors">Minelli Chiara, Campotaro Andrea</span>
+        </div>
+        <a href="https://wdd.consiglio.vda.it/consiglio/ilaweb20.nsf/TestoAllegatoDownload.xsp/pub/XVII/2026/20768?kt=2026%24LEGAT%2420768%24TESTO%242" class="download-btn" target="_blank">SCARICA TESTO (PDF)</a>
+    </div>
+
+    <div class="item">
+        <div class="odg-num">43</div>
+        <div class="details">
+            <h3>Interpellanza n. 140/XVII</h3>
+            <span class="title">Stato dell'arte della sperimentazione della riforma della disabilità.</span>
+            <span class="authors">Torrione Eugenio</span>
+        </div>
+        <a href="https://wdd.consiglio.vda.it/consiglio/ilaweb20.nsf/TestoAllegatoDownload.xsp/pub/XVII/2026/20734?kt=2026%24LEGAT%2420734%24TESTO%242" class="download-btn" target="_blank">SCARICA TESTO (PDF)</a>
+    </div>
+
+    <div class="item">
+        <div class="odg-num">48</div>
+        <div class="details">
+            <h3>Interpellanza n. 136/XVII</h3>
+            <span class="title">Disparità tra Comuni nella gestione dell'imposta di soggiorno per le locazioni turistiche.</span>
+            <span class="authors">Campotaro Andrea, Minelli Chiara</span>
+        </div>
+        <a href="https://wdd.consiglio.vda.it/consiglio/ilaweb20.nsf/TestoAllegatoDownload.xsp/pub/XVII/2026/20724?kt=2026%24LEGAT%2420724%24TESTO%242" class="download-btn" target="_blank">SCARICA TESTO (PDF)</a>
+    </div>
+
+    <div class="item">
+        <div class="odg-num">51</div>
+        <div class="details">
+            <h3>Mozione n. 26/XVII</h3>
+            <span class="title">8 marzo - Giornata Internazionale della Donna: tra traguardi storici raggiunti e sfida culturale del consenso libero, attuale ed esplicito.</span>
+            <span class="authors">Forcellati C., Centoz F., Minelli C., Torrione E., Campotaro A.</span>
+        </div>
+        <a href="https://wdd.consiglio.vda.it/consiglio/ilaweb20.nsf/TestoAllegatoDownload.xsp/pub/XVII/2026/20730?kt=2026%24LEGAT%2420730%24TESTO%242" class="download-btn" target="_blank">SCARICA TESTO (PDF)</a>
+    </div>
+
+    <div class="item">
+        <div class="odg-num">54</div>
+        <div class="details">
+            <h3>Mozione n. 29/XVII</h3>
+            <span class="title">Revisione della disciplina sull'origine doganale dei prodotti agricoli e alimentari.</span>
+            <span class="authors">Campotaro A., Minelli C. (Firme multiple)</span>
+        </div>
+        <a href="https://wdd.consiglio.vda.it/consiglio/ilaweb20.nsf/TestoAllegatoDownload.xsp/pub/XVII/2026/20753?kt=2026%24LEGAT%2420753%24TESTO%242" class="download-btn" target="_blank">SCARICA TESTO (PDF)</a>
+    </div>
+
+    <div class="item">
+        <div class="odg-num">56</div>
+        <div class="details">
+            <h3>Mozione n. 28/XVII</h3>
+            <span class="title">Incentivare il trasporto pubblico senza penalizzazioni: revisione delle tariffe SPECIAL20.</span>
+            <span class="authors">Campotaro Andrea, Minelli Chiara, Torrione Eugenio</span>
+        </div>
+        <a href="https://wdd.consiglio.vda.it/consiglio/ilaweb20.nsf/TestoAllegatoDownload.xsp/pub/XVII/2026/20735?kt=2026%24LEGAT%2420735%24TESTO%242" class="download-btn" target="_blank">SCARICA TESTO (PDF)</a>
+    </div>
+
+</div>
+
+<footer>
+    Documento con i testi ufficiali dell'aula - Seduta del 25-26 marzo 2026.
+</footer>
+
+</body>
+</html>
