@@ -3,108 +3,88 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Iniziative Consiliari - Ordine Cronologico ODG</title>
+    <title>Iniziative Consiliari - Download Testi Aula</title>
     <style>
         body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            line-height: 1.6;
-            color: #333;
-            max-width: 900px;
-            margin: 40px auto;
+            font-family: 'Segoe UI', Helvetica, Arial, sans-serif;
+            line-height: 1.5;
+            color: #2d3748;
+            max-width: 1000px;
+            margin: 30px auto;
             padding: 0 20px;
-            background-color: #f4f7f9;
+            background-color: #f8fafc;
         }
         header {
-            border-bottom: 3px solid #004481;
-            margin-bottom: 30px;
-            padding-bottom: 15px;
-        }
-        h1 {
-            color: #004481;
-            font-size: 1.8rem;
-            margin: 0;
-        }
-        .subtitle {
-            color: #555;
-            font-size: 1.1rem;
-            margin-top: 5px;
-        }
-        ul {
-            list-style: none;
-            padding: 0;
-            margin-top: 20px;
-        }
-        li {
-            background: white;
-            margin-bottom: 12px;
-            padding: 20px;
-            border-radius: 6px;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.06);
-            border-left: 6px solid #cbd5e0;
-            transition: all 0.2s ease-in-out;
-            display: flex;
-            align-items: flex-start;
-        }
-        li:hover {
-            transform: translateX(8px);
-            border-left-color: #004481;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-        }
-        .odg-container {
-            flex-shrink: 0;
-            margin-right: 20px;
+            background-color: #004481;
+            color: white;
+            padding: 25px;
+            border-radius: 8px 8px 0 0;
             text-align: center;
         }
+        header h1 { margin: 0; font-size: 1.6rem; }
+        header p { margin: 5px 0 0; opacity: 0.9; }
+        .list-container {
+            background: white;
+            border: 1px solid #e2e8f0;
+            border-radius: 0 0 8px 8px;
+            overflow: hidden;
+        }
+        .item {
+            display: grid;
+            grid-template-columns: 60px 1fr 180px;
+            align-items: center;
+            padding: 20px;
+            border-bottom: 1px solid #edf2f7;
+            transition: background 0.2s;
+        }
+        .item:last-child { border-bottom: none; }
+        .item:hover { background-color: #f1f5f9; }
         .odg-num {
-            display: block;
-            background: #004481;
-            color: white;
-            width: 40px;
-            height: 40px;
-            line-height: 40px;
-            border-radius: 50%;
+            font-size: 1.4rem;
             font-weight: 800;
-            font-size: 1.1rem;
-        }
-        .content-container {
-            flex-grow: 1;
-        }
-        .atto-badge {
-            font-weight: 700;
             color: #004481;
-            display: inline-block;
-            margin-bottom: 5px;
-            font-size: 0.9rem;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
+            text-align: center;
         }
-        .titolo-link {
-            display: block;
-            color: #1a202c;
-            text-decoration: none;
-            font-weight: 500;
-            font-size: 1.05rem;
-            line-height: 1.4;
-        }
-        .titolo-link:hover {
-            color: #0056b3;
-            text-decoration: underline;
-        }
-        .firmatari {
-            display: block;
+        .details h3 {
+            margin: 0 0 4px 0;
             font-size: 0.85rem;
             color: #718096;
-            margin-top: 8px;
+            text-transform: uppercase;
+        }
+        .details .title {
+            font-weight: 600;
+            font-size: 1.05rem;
+            color: #1a202c;
+            display: block;
+            margin-bottom: 5px;
+        }
+        .details .authors {
+            font-size: 0.85rem;
+            color: #4a5568;
             font-style: italic;
         }
-        footer {
-            margin-top: 60px;
-            font-size: 0.9rem;
-            color: #718096;
+        .download-btn {
+            display: inline-block;
+            background-color: #e53e3e;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.8rem;
             text-align: center;
-            border-top: 1px solid #cbd5e0;
-            padding-top: 25px;
-            padding-bottom: 40px;
+            transition: background 0.2s;
+        }
+        .download-btn:hover { background-color: #c53030; }
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 0.85rem;
+            color: #a0aec0;
+        }
+        @media (max-width: 768px) {
+            .item { grid-template-columns: 1fr; gap: 15px; text-align: center; }
+            .download-btn { width: 100%; }
         }
     </style>
 </head>
@@ -112,123 +92,135 @@
 
 <header>
     <h1>Consiglio Regionale della Valle d'Aosta</h1>
-    <p class="subtitle">Iniziative Minelli, Campotaro, Torrione - Adunanza 8/9 aprile 2026</p>
+    <p>Adunanza 8-9 Aprile 2026 | Download Testi Iniziative</p>
 </header>
 
-<main>
-    <ul>
-        <li>
-            <div class="odg-container"><span class="odg-num">7</span></div>
-            <div class="content-container">
-                <span class="atto-badge">Mozione n. 28/XVII</span>
-                <a class="titolo-link" href="https://wdd.consiglio.vda.it/consiglio/ilaweb20.nsf/Fascicolo.xsp/pub/XVII/2026/20735?lang=it" target="_blank">Incentivare il trasporto pubblico senza penalizzazioni: revisione delle tariffe SPECIAL20.</a>
-                <span class="firmatari">Campotaro Andrea, Minelli Chiara, Torrione Eugenio</span>
-            </div>
-        </li>
+<div class="list-container">
 
-        <li>
-            <div class="odg-container"><span class="odg-num">15</span></div>
-            <div class="content-container">
-                <span class="atto-badge">Interrogazione n. 142/XVII</span>
-                <a class="titolo-link" href="https://wdd.consiglio.vda.it/consiglio/ilaweb20.nsf/Fascicolo.xsp/pub/XVII/2026/20798?lang=it" target="_blank">Stato della procedura di connessione permanente particolare ex artt. 23.3 e 23.4 del Testo integrato connessioni della ARERA - Frazione Clavalité in Comune di Fénis.</a>
-                <span class="firmatari">Minelli Chiara</span>
-            </div>
-        </li>
+    <div class="item">
+        <div class="odg-num">7</div>
+        <div class="details">
+            <h3>Mozione n. 28/XVII</h3>
+            <span class="title">Incentivare il trasporto pubblico senza penalizzazioni: revisione delle tariffe SPECIAL20.</span>
+            <span class="authors">Campotaro Andrea, Minelli Chiara, Torrione Eugenio</span>
+        </div>
+        <a href="https://wdd.consiglio.vda.it/consiglio/ilaweb20.nsf/TestoAllegatoDownload.xsp/pub/XVII/2026/20735?kt=2026%24LEGAT%2420735%24TESTO%242" class="download-btn" target="_blank">SCARICA TESTO (PDF)</a>
+    </div>
 
-        <li>
-            <div class="odg-container"><span class="odg-num">16</span></div>
-            <div class="content-container">
-                <span class="atto-badge">Interrogazione n. 144/XVII</span>
-                <a class="titolo-link" href="https://wdd.consiglio.vda.it/consiglio/ilaweb20.nsf/Fascicolo.xsp/pub/XVII/2026/20804?lang=it" target="_blank">Stato di avanzamento del progetto "Fattoria solare Pioule" nel Comune di Saint-Vincent.</a>
-                <span class="firmatari">Campotaro Andrea</span>
-            </div>
-        </li>
+    <div class="item">
+        <div class="odg-num">15</div>
+        <div class="details">
+            <h3>Interrogazione n. 142/XVII</h3>
+            <span class="title">Stato della procedura di connessione permanente particolare ex artt. 23.3 e 23.4 del Testo integrato connessioni della ARERA - Frazione Clavalité in Comune di Fénis.</span>
+            <span class="authors">Minelli Chiara</span>
+        </div>
+        <a href="https://wdd.consiglio.vda.it/consiglio/ilaweb20.nsf/TestoAllegatoDownload.xsp/pub/XVII/2026/20798?kt=2026%24LEGAT%2420798%24TESTO%242" class="download-btn" target="_blank">SCARICA TESTO (PDF)</a>
+    </div>
 
-        <li>
-            <div class="odg-container"><span class="odg-num">18</span></div>
-            <div class="content-container">
-                <span class="atto-badge">Interrogazione n. 143/XVII</span>
-                <a class="titolo-link" href="https://wdd.consiglio.vda.it/consiglio/ilaweb20.nsf/Fascicolo.xsp/pub/XVII/2026/20801?lang=it" target="_blank">Osservatorio regionale rifiuti: a quando la convocazione?</a>
-                <span class="firmatari">Minelli Chiara, Campotaro Andrea</span>
-            </div>
-        </li>
+    <div class="item">
+        <div class="odg-num">16</div>
+        <div class="details">
+            <h3>Interrogazione n. 144/XVII</h3>
+            <span class="title">Stato di avanzamento del progetto "Fattoria solare Pioule" nel Comune di Saint-Vincent.</span>
+            <span class="authors">Campotaro Andrea</span>
+        </div>
+        <a href="https://wdd.consiglio.vda.it/consiglio/ilaweb20.nsf/TestoAllegatoDownload.xsp/pub/XVII/2026/20804?kt=2026%24LEGAT%2420804%24TESTO%242" class="download-btn" target="_blank">SCARICA TESTO (PDF)</a>
+    </div>
 
-        <li>
-            <div class="odg-container"><span class="odg-num">19</span></div>
-            <div class="content-container">
-                <span class="atto-badge">Interrogazione n. 141/XVII</span>
-                <a class="titolo-link" href="https://wdd.consiglio.vda.it/consiglio/ilaweb20.nsf/Fascicolo.xsp/pub/XVII/2026/20796?lang=it" target="_blank">Ticket e medicinali.</a>
-                <span class="firmatari">Minelli Chiara</span>
-            </div>
-        </li>
+    <div class="item">
+        <div class="odg-num">18</div>
+        <div class="details">
+            <h3>Interrogazione n. 143/XVII</h3>
+            <span class="title">Osservatorio regionale rifiuti: a quando la convocazione?</span>
+            <span class="authors">Minelli Chiara, Campotaro Andrea</span>
+        </div>
+        <a href="https://wdd.consiglio.vda.it/consiglio/ilaweb20.nsf/TestoAllegatoDownload.xsp/pub/XVII/2026/20801?kt=2026%24LEGAT%2420801%24TESTO%242" class="download-btn" target="_blank">SCARICA TESTO (PDF)</a>
+    </div>
 
-        <li>
-            <div class="odg-container"><span class="odg-num">24</span></div>
-            <div class="content-container">
-                <span class="atto-badge">Interpellanza n. 153/XVII</span>
-                <a class="titolo-link" href="https://wdd.consiglio.vda.it/consiglio/ilaweb20.nsf/Fascicolo.xsp/pub/XVII/2026/20799?lang=it" target="_blank">Rinnovo dei vertici societari di CVA Spa e di CVA Eos Srl.</a>
-                <span class="firmatari">Minelli Chiara, Campotaro Andrea</span>
-            </div>
-        </li>
+    <div class="item">
+        <div class="odg-num">19</div>
+        <div class="details">
+            <h3>Interrogazione n. 141/XVII</h3>
+            <span class="title">Ticket e medicinali.</span>
+            <span class="authors">Minelli Chiara</span>
+        </div>
+        <a href="https://wdd.consiglio.vda.it/consiglio/ilaweb20.nsf/TestoAllegatoDownload.xsp/pub/XVII/2026/20796?kt=2026%24LEGAT%2420796%24TESTO%242" class="download-btn" target="_blank">SCARICA TESTO (PDF)</a>
+    </div>
 
-        <li>
-            <div class="odg-container"><span class="odg-num">30</span></div>
-            <div class="content-container">
-                <span class="atto-badge">Interpellanza n. 154/XVII</span>
-                <a class="titolo-link" href="https://wdd.consiglio.vda.it/consiglio/ilaweb20.nsf/Fascicolo.xsp/pub/XVII/2026/20800?lang=it" target="_blank">Iniziative per la riduzione del numero di alunni per classe.</a>
-                <span class="firmatari">Campotaro Andrea</span>
-            </div>
-        </li>
+    <div class="item">
+        <div class="odg-num">24</div>
+        <div class="details">
+            <h3>Interpellanza n. 153/XVII</h3>
+            <span class="title">Rinnovo dei vertici societari di CVA Spa e di CVA Eos Srl.</span>
+            <span class="authors">Minelli Chiara, Campotaro Andrea</span>
+        </div>
+        <a href="https://wdd.consiglio.vda.it/consiglio/ilaweb20.nsf/TestoAllegatoDownload.xsp/pub/XVII/2026/20799?kt=2026%24LEGAT%2420799%24TESTO%242" class="download-btn" target="_blank">SCARICA TESTO (PDF)</a>
+    </div>
 
-        <li>
-            <div class="odg-container"><span class="odg-num">31</span></div>
-            <div class="content-container">
-                <span class="atto-badge">Interpellanza n. 139/XVII</span>
-                <a class="titolo-link" href="https://wdd.consiglio.vda.it/consiglio/ilaweb20.nsf/Fascicolo.xsp/pub/XVII/2026/20731?lang=it" target="_blank">Misura strutturale di conciliazione vita e lavoro nel periodo estivo.</a>
-                <span class="firmatari">Torrione Eugenio</span>
-            </div>
-        </li>
+    <div class="item">
+        <div class="odg-num">30</div>
+        <div class="details">
+            <h3>Interpellanza n. 154/XVII</h3>
+            <span class="title">Iniziative per la riduzione del numero di alunni per classe.</span>
+            <span class="authors">Campotaro Andrea</span>
+        </div>
+        <a href="https://wdd.consiglio.vda.it/consiglio/ilaweb20.nsf/TestoAllegatoDownload.xsp/pub/XVII/2026/20800?kt=2026%24LEGAT%2420800%24TESTO%242" class="download-btn" target="_blank">SCARICA TESTO (PDF)</a>
+    </div>
 
-        <li>
-            <div class="odg-container"><span class="odg-num">32</span></div>
-            <div class="content-container">
-                <span class="atto-badge">Interpellanza n. 152/XVII</span>
-                <a class="titolo-link" href="https://wdd.consiglio.vda.it/consiglio/ilaweb20.nsf/Fascicolo.xsp/pub/XVII/2026/20797?lang=it" target="_blank">Consigliera di parità: quale futuro?</a>
-                <span class="firmatari">Minelli Chiara</span>
-            </div>
-        </li>
+    <div class="item">
+        <div class="odg-num">31</div>
+        <div class="details">
+            <h3>Interpellanza n. 139/XVII</h3>
+            <span class="title">Misura strutturale di conciliazione vita e lavoro nel periodo estivo.</span>
+            <span class="authors">Torrione Eugenio</span>
+        </div>
+        <a href="https://wdd.consiglio.vda.it/consiglio/ilaweb20.nsf/TestoAllegatoDownload.xsp/pub/XVII/2026/20731?kt=2026%24LEGAT%2420731%24TESTO%242" class="download-btn" target="_blank">SCARICA TESTO (PDF)</a>
+    </div>
 
-        <li>
-            <div class="odg-container"><span class="odg-num">37</span></div>
-            <div class="content-container">
-                <span class="atto-badge">Interpellanza n. 140/XVII</span>
-                <a class="titolo-link" href="https://wdd.consiglio.vda.it/consiglio/ilaweb20.nsf/Fascicolo.xsp/pub/XVII/2026/20734?lang=it" target="_blank">Stato dell'arte della sperimentazione della riforma della disabilità.</a>
-                <span class="firmatari">Torrione Eugenio</span>
-            </div>
-        </li>
+    <div class="item">
+        <div class="odg-num">32</div>
+        <div class="details">
+            <h3>Interpellanza n. 152/XVII</h3>
+            <span class="title">Consigliera di parità: quale futuro?</span>
+            <span class="authors">Minelli Chiara</span>
+        </div>
+        <a href="https://wdd.consiglio.vda.it/consiglio/ilaweb20.nsf/TestoAllegatoDownload.xsp/pub/XVII/2026/20797?kt=2026%24LEGAT%2420797%24TESTO%242" class="download-btn" target="_blank">SCARICA TESTO (PDF)</a>
+    </div>
 
-        <li>
-            <div class="odg-container"><span class="odg-num">44</span></div>
-            <div class="content-container">
-                <span class="atto-badge">Mozione n. 32/XVII</span>
-                <a class="titolo-link" href="https://wdd.consiglio.vda.it/consiglio/ilaweb20.nsf/Fascicolo.xsp/pub/XVII/2026/20806?lang=it" target="_blank">Impegno ad approfondire iter e procedure delle norme di attuazione e funzionamento della Commissione paritetica.</a>
-                <span class="firmatari">Minelli Chiara (Firme multiple)</span>
-            </div>
-        </li>
+    <div class="item">
+        <div class="odg-num">37</div>
+        <div class="details">
+            <h3>Interpellanza n. 140/XVII</h3>
+            <span class="title">Stato dell'arte della sperimentazione della riforma della disabilità.</span>
+            <span class="authors">Torrione Eugenio</span>
+        </div>
+        <a href="https://wdd.consiglio.vda.it/consiglio/ilaweb20.nsf/TestoAllegatoDownload.xsp/pub/XVII/2026/20734?kt=2026%24LEGAT%2420734%24TESTO%242" class="download-btn" target="_blank">SCARICA TESTO (PDF)</a>
+    </div>
 
-        <li>
-            <div class="odg-container"><span class="odg-num">45</span></div>
-            <div class="content-container">
-                <span class="atto-badge">Mozione n. 29/XVII</span>
-                <a class="titolo-link" href="https://wdd.consiglio.vda.it/consiglio/ilaweb20.nsf/Fascicolo.xsp/pub/XVII/2026/20753?lang=it" target="_blank">Revisione della disciplina sull'origine doganale dei prodotti agricoli e alimentari.</a>
-                <span class="firmatari">Campotaro Andrea, Minelli Chiara (Firme multiple)</span>
-            </div>
-        </li>
-    </ul>
-</main>
+    <div class="item">
+        <div class="odg-num">44</div>
+        <div class="details">
+            <h3>Mozione n. 32/XVII</h3>
+            <span class="title">Impegno ad approfondire iter e procedure delle norme di attuazione e funzionamento della Commissione paritetica.</span>
+            <span class="authors">Minelli Chiara (Firme multiple)</span>
+        </div>
+        <a href="https://wdd.consiglio.vda.it/consiglio/ilaweb20.nsf/TestoAllegatoDownload.xsp/pub/XVII/2026/20806?kt=2026%24LEGAT%2420806%24TESTO%242" class="download-btn" target="_blank">SCARICA TESTO (PDF)</a>
+    </div>
+
+    <div class="item">
+        <div class="odg-num">45</div>
+        <div class="details">
+            <h3>Mozione n. 29/XVII</h3>
+            <span class="title">Revisione della disciplina sull'origine doganale dei prodotti agricoli e alimentari.</span>
+            <span class="authors">Campotaro Andrea, Minelli Chiara (Firme multiple)</span>
+        </div>
+        <a href="https://wdd.consiglio.vda.it/consiglio/ilaweb20.nsf/TestoAllegatoDownload.xsp/pub/XVII/2026/20753?kt=2026%24LEGAT%2420753%24TESTO%242" class="download-btn" target="_blank">SCARICA TESTO (PDF)</a>
+    </div>
+
+</div>
 
 <footer>
-    Elenco ordinato per punto all'Ordine del Giorno - Consiglio Regionale della Valle d'Aosta.
+    Link generati seguendo il protocollo di download diretto del Consiglio Regionale della Valle d'Aosta.
 </footer>
 
 </body>
